@@ -1,0 +1,22 @@
+# Core dependencies
+pydantic>=2.0.0
+pyyaml>=6.0
+
+# AI/LLM providers (optional - install as needed)
+anthropic>=0.18.0
+
+# Full installation extras
+# Uncomment these for full features:
+# langchain>=0.1.0
+# langgraph>=0.0.20
+# openai>=1.12.0
+# google-generativeai>=0.3.0
+# docker>=7.0.0
+# redis>=5.0.0
+# sqlalchemy>=2.0.0
+
+# Development dependencies
+# pytest>=7.0.0
+# pytest-asyncio>=0.21.0
+# black>=23.0.0
+# ruff>=0.1.0
